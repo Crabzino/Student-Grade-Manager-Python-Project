@@ -1,0 +1,52 @@
+[
+    {
+        "Name": "John Snow",
+        "Age": 18,
+        "Courses": [
+            "Maths",
+            "Geography"
+        ],
+        "Grades": [
+            56,
+            78
+        ],
+        "Average Grade": 67.0
+    },
+    {
+        "Name": "Victoria Jones",
+        "Age": 17,
+        "Courses": [
+            "English",
+            "Maths"
+        ],
+        "Grades": [
+            56,
+            78
+        ],
+        "Average Grade": 67.0
+    },
+    {
+        "Name": "Max Stones",
+        "Age": 23,
+        "Courses": [
+            "Science",
+            "Design"
+        ],
+        "Grades": [
+            45,
+            89
+        ],
+        "Average Grade": 67.0
+    },
+    {
+        "Name": "Ella Mill",
+        "Age": 17,
+        "Courses": [
+            "Maths"
+        ],
+        "Grades": [
+            34
+        ],
+        "Average Grade": 34.0
+    }
+]
